@@ -401,7 +401,7 @@ Chỉ tạo traffic attack trên topology Mininet cô lập và target thuộc m
 trỏ generator vào mạng/thiết bị bên ngoài. Chỉ chạy một topology Mininet tại một
 thời điểm trên cùng máy.
 
-## 7. Lệnh chạy thực nghiệm Mininet (hướng dẫn dùng chung mọi máy)
+## 7. Lệnh chạy thực nghiệm Mininet
 
 Thực hiện các lệnh sau trên Ubuntu/Linux. Ở cả ba terminal, chuyển về đúng thư mục
 gốc repo trước khi chạy để `$PWD` trỏ tới đường dẫn hiện tại trên máy đó. Đừng thay
